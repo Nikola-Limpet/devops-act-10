@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Activity 10 - Static Website on EC2</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      text-align: center;
+      padding: 2rem;
+      max-width: 700px;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(90deg, #f7971e, #ffd200);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: #aaa;
+      margin-bottom: 2rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      backdrop-filter: blur(10px);
+    }
+
+    .flow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .flow-step {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    .flow-arrow {
+      color: #ffd200;
+      font-size: 1.2rem;
+    }
+
+    .info {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .info-item {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: left;
+    }
+
+    .info-item h3 {
+      color: #ffd200;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      margin-bottom: 0.3rem;
+    }
+
+    .info-item p {
+      color: #ccc;
+      font-size: 0.95rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(90deg, #f7971e, #ffd200);
+      color: #000;
+      font-weight: 700;
+      padding: 0.4rem 1.2rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      color: #555;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hello from EC2!</h1>
+    <p class="subtitle">DevOps Activity 10 &mdash; Static Website Hosted with Terraform + Nginx</p>
+
+    <div class="card">
+      <h2>Deployment Flow</h2>
+      <div class="flow">
+        <span class="flow-step">Terraform</span>
+        <span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">EC2</span>
+        <span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Nginx</span>
+        <span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">GitHub</span>
+        <span class="flow-arrow">&rarr;</span>
+        <span class="flow-step">Live Site</span>
+      </div>
+
+      <div class="info">
+        <div class="info-item">
+          <h3>Server</h3>
+          <p>Amazon EC2 (t2.micro)</p>
+        </div>
+        <div class="info-item">
+          <h3>Web Server</h3>
+          <p>Nginx on Amazon Linux 2023</p>
+        </div>
+        <div class="info-item">
+          <h3>IaC Tool</h3>
+          <p>Terraform</p>
+        </div>
+        <div class="info-item">
+          <h3>Source</h3>
+          <p>GitHub Repository</p>
+        </div>
+      </div>
+    </div>
+
+    <span class="badge">Deployed Successfully</span>
+
+    <footer>
+      <p>Student: Nikola-Limpet | AUPP DevOps Class 2026</p>
+    </footer>
+  </div>
+</body>
+</html>
